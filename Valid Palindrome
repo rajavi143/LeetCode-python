@@ -1,0 +1,9 @@
+class Solution(object):
+    def isPalindrome(self, s):
+        s=s.lower()
+        result=""
+        for i in s:
+            if i.isalnum():
+                result+=i
+        return result==result[::-1]
+        
